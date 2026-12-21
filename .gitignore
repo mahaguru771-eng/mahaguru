@@ -1,0 +1,12 @@
+# dependencies and build output
+node_modules
+.next
+.open-next
+.wrangler
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets and local settings: never upload these
+.env.local
+.env*.local
+.dev.vars
